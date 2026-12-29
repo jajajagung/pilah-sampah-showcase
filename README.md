@@ -1,10 +1,14 @@
 # Pilah Sampah
 
-Game UI and 3D character preparation for a Unity recycling game
+An educational 3D game where players learn to manage waste by collecting, sorting and processing it, then turning recycled materials into useful items.
 
 [Play on itch.io](https://scabedo-studio.itch.io/pilah-sampah) · [Watch trailer](https://youtu.be/Z6y4kK5lr_g) · [Portfolio](https://afriza-jein.vercel.app/en/)
 
 [![Pilah Sampah gameplay](https://afriza-jein.vercel.app/media/pilah-stage-1.jpg)](https://youtu.be/Z6y4kK5lr_g)
+
+## My contribution and use of AI
+
+I used AI throughout the development of Pilah Sampah, from planning concepts and designing mechanics to creating assets, designing interfaces, writing code, testing in Unity and publishing on itch.io. I guided the AI according to each game’s goals, reviewed the results and refined anything that felt off during playtesting.
 
 ## Making three stages easy to follow
 
